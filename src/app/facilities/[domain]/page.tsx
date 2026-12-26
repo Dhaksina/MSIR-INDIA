@@ -1,5 +1,11 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import FacilityDomainClient from './FacilityDomainClient';
+import { facilityMetadata } from '@/lib/seo';
+
+export function generateMetadata({ params }: { params: { domain: string } }): Metadata {
+  return facilityMetadata(params.domain);
+}
 
 export const dynamicParams = false;
 

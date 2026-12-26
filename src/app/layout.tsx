@@ -8,15 +8,43 @@ import { AuthProvider } from '@/context/AuthContext';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.msirindia.com'),
-  title: 'MSIR INDIA | Next-Gen Industrial Calibration & Testing Experience (2026)',
-  description: 'Awwwards-level interactive web experience for MSIR INDIA - NABL ISO/IEC 17025 accredited calibration, testing, & industrial metrology laboratory in Chennai.',
-  keywords: ['MSIR INDIA', 'Calibration Chennai', 'NABL Calibration Lab', 'Electrical Calibration', 'Pressure Testing', 'Thermal Metrology', 'Industrial Testing'],
+  title: 'NABL Calibration Lab in Chennai, India | MSIR INDIA',
+  description: 'MSIR INDIA is a NABL ISO/IEC 17025 calibration laboratory in Chennai & Bengaluru — electrotechnical, pressure, temperature & humidity, mass & volume, dimensional and flow calibration services. Book calibration online or request a quote.',
+  keywords: ['NABL calibration lab Chennai', 'calibration services Chennai', 'NABL accredited calibration laboratory India', 'electrotechnical calibration', 'pressure calibration lab', 'temperature calibration lab', 'weighing balance calibration', 'calibration lab Bengaluru'],
+  alternates: { canonical: 'https://www.msirindia.com/' },
   openGraph: {
-    title: 'MSIR INDIA | Next-Gen Calibration & Testing',
-    description: 'Cinematic, interactive web application for MSIR INDIA Precision Calibration Laboratories.',
+    title: 'NABL Calibration Lab in Chennai, India | MSIR INDIA',
+    description: 'Electrotechnical, pressure, thermal, mass, dimensional and flow calibration services in Chennai & Bengaluru by MSIR INDIA.',
     type: 'website',
-    url: 'https://www.msirindia.com',
+    url: 'https://www.msirindia.com/',
+    siteName: 'MSIR INDIA',
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'NABL Calibration Lab in Chennai, India | MSIR INDIA',
+    description: 'Electrotechnical, pressure, thermal, mass, dimensional and flow calibration services in Chennai & Bengaluru by MSIR INDIA.',
+  },
+};
+
+// LocalBusiness / Organization schema. Address, phone and email below are from
+// MSIR public documents and must be confirmed by Kamal as current before deploy.
+const localBusinessJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  '@id': 'https://www.msirindia.com/#organization',
+  name: 'MSIR INDIA',
+  legalName: 'MSIR India Pvt Ltd',
+  url: 'https://www.msirindia.com/',
+  email: 'calibration@msirindia.com',
+  telephone: '+91 97898 77567',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Chromepet, Chennai',
+    addressRegion: 'Tamil Nadu',
+    postalCode: '600044',
+    addressCountry: 'IN',
+  },
+  areaServed: ['Chennai', 'Bengaluru', 'India'],
 };
 
 export default function RootLayout({
@@ -32,6 +60,10 @@ export default function RootLayout({
         <link
           href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
           rel="stylesheet"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
         />
       </head>
       <body className="bg-dark-900 text-white min-h-screen relative antialiased selection:bg-amber-500/30 selection:text-amber-400">

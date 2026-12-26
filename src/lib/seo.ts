@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-export const SITE_URL = 'https://www.msirindia.com';
+export const SITE_URL = 'https://msirindia.com';
 
 export const FACILITY_SEO: Record<string, { title: string; description: string; keywords: string[] }> = {
   electrotechnical: {

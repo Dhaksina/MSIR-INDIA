@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://www.msirindia.com/sitemap.xml
+Sitemap: https://msirindia.com/sitemap.xml

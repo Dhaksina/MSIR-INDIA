@@ -582,7 +582,7 @@ export default function ElectrotechnicalFacilityPage() {
               </div>
               <div className="hidden md:flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-950 border border-neutral-800 text-neutral-400">
                 <ShieldCheck className="w-3 h-3 text-amber-400" />
-                <span>NABL CC-2891</span>
+                <span>NABL CC-3687</span>
               </div>
             </div>
           </div>
@@ -1170,7 +1170,7 @@ export default function ElectrotechnicalFacilityPage() {
                       <span className="text-[10px] font-mono text-amber-400 uppercase font-bold">TIER 3 // MSIR INDIA ACCREDITED FACILITY</span>
                       <p className="text-xs font-bold text-amber-300">Fluke 5730A, Keysight 3458A, Rubidium Standard</p>
                     </div>
-                    <span className="px-2 py-0.5 rounded bg-amber-500 text-dark-950 font-bold text-[10px] font-mono">NABL CC-2891</span>
+                    <span className="px-2 py-0.5 rounded bg-amber-500 text-dark-950 font-bold text-[10px] font-mono">NABL CC-3687</span>
                   </div>
 
                   <div className="w-0.5 h-3 bg-amber-500/50 mx-auto" />

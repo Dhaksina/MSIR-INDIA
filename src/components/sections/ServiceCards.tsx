@@ -35,7 +35,7 @@ export default function ServiceCards() {
       features: ['8.5 Digit Multimeter Master Calibration', 'DC/AC Voltage & Current to 100 kV / 1000 A', 'RF & Microwave Frequency up to 26.5 GHz', 'Oscilloscope Bandwidth Verification'],
       instruments: ['Fluke 5730A', 'Keysight 3458A', 'Tektronix MSO Series', 'Megger Insulation Testers'],
       turnaround: '24 - 48 Hours',
-      accreditation: 'NABL CC-2891 / ISO 17025',
+      accreditation: 'NABL CC-3687 / ISO 17025',
     },
     {
       id: 'pressure-vacuum',
@@ -49,7 +49,7 @@ export default function ServiceCards() {
       features: ['Pneumatic & Hydraulic Dead Weight Testing', 'Digital Manometer & Transmitter Calibration', 'Differential & Absolute Pressure Verification', 'Safety Relief Valve Pop-Pressure Testing'],
       instruments: ['WIKA Deadweight Testers', 'Druck PACE6000', 'Fluke 700 Series', 'Ashcroft Master Gauges'],
       turnaround: '24 Hours',
-      accreditation: 'NABL CC-2891 / ISO 17025',
+      accreditation: 'NABL CC-3687 / ISO 17025',
     },
     {
       id: 'thermal-temperature',
@@ -63,7 +63,7 @@ export default function ServiceCards() {
       features: ['SPRT & PRT Primary Cell Calibration', 'Infrared Pyrometer & Thermal Imager Calibration', 'Cold Storage & Oven Validation Mapping', 'Thermocouple Type R, S, B, K, J Calibration'],
       instruments: ['Isotech Water Cells', 'Fluke 1595A Super-Thermometer', 'FLIR IR Reference Sources'],
       turnaround: '48 Hours',
-      accreditation: 'NABL CC-2891 / ISO 17025',
+      accreditation: 'NABL CC-3687 / ISO 17025',
     },
     {
       id: 'mechanical-dimensional',
@@ -77,7 +77,7 @@ export default function ServiceCards() {
       features: ['Laser Interferometer Linear Positioning', 'Grade 0 & 00 Gauge Block Calibration', 'Granite Surface Plate Flatness Mapping', 'Optical Profile Projector Angle Verification'],
       instruments: ['Mitutoyo Laser Micrometers', 'Renishaw XL-80 Laser', 'Taylor Hobson Profilometer'],
       turnaround: '24 - 48 Hours',
-      accreditation: 'NABL CC-2891 / ISO 17025',
+      accreditation: 'NABL CC-3687 / ISO 17025',
     },
     {
       id: 'torque-force',
@@ -91,7 +91,7 @@ export default function ServiceCards() {
       features: ['Automated Torque Wrench Calibration up to 2000 Nm', 'Load Cell & Force Transducer Calibration to 500 kN', 'E2, F1 Class Standard Weight Verification', 'Analytical Micro-Balance Calibration'],
       instruments: ['Norbar Torque Calibration Bench', 'Interface Force Load Cells', 'Sartorius Microbalances'],
       turnaround: '24 Hours',
-      accreditation: 'NABL CC-2891 / ISO 17025',
+      accreditation: 'NABL CC-3687 / ISO 17025',
     },
     {
       id: 'rf-telecom',
@@ -105,7 +105,7 @@ export default function ServiceCards() {
       features: ['Vector Network Analyzer S-Parameter Calibration', 'Spectrum Analyzer Amplitude & Frequency Fidelity', 'Rubidium Atomic Clock Frequency Standard', 'RF Power Meter & Sensor Calibration'],
       instruments: ['Keysight N9030B Signal Analyzer', 'Rohde & Schwarz Vector Generators', 'SRS Rubidium Frequency Standard'],
       turnaround: '48 Hours',
-      accreditation: 'NABL CC-2891 / ISO 17025',
+      accreditation: 'NABL CC-3687 / ISO 17025',
     },
   ];
 

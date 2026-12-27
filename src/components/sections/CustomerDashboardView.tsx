@@ -28,7 +28,7 @@ export default function CustomerDashboardView() {
       status: 'Calibrated',
       statusColor: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/30',
       dueDate: '2027-07-28',
-      certNo: 'NABL-CC2891-2026-0914',
+      certNo: 'NABL-CC3687-2026-0914',
     },
     {
       id: 'MSIR-JOB-9842',
@@ -38,7 +38,7 @@ export default function CustomerDashboardView() {
       status: 'In Calibration',
       statusColor: 'text-amber-400 bg-amber-500/10 border-amber-500/30',
       dueDate: '2026-08-02',
-      certNo: 'NABL-CC2891-2026-0915',
+      certNo: 'NABL-CC3687-2026-0915',
     },
     {
       id: 'MSIR-JOB-9843',
@@ -48,7 +48,7 @@ export default function CustomerDashboardView() {
       status: 'Dispatched',
       statusColor: 'text-cyan-400 bg-cyan-500/10 border-cyan-500/30',
       dueDate: '2027-06-15',
-      certNo: 'NABL-CC2891-2026-0916',
+      certNo: 'NABL-CC3687-2026-0916',
     },
     {
       id: 'MSIR-JOB-9844',

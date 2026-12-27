@@ -55,7 +55,7 @@ export default function ScrollStorytelling() {
       ],
       description:
         'Advanced electrical calibration environment equipped with Keysight & Fluke primary reference standards. Calibration of Digital Multimeters, Oscilloscopes, Power Analyzers, High-Voltage Probes, and Frequency Synthesizers.',
-      standards: ['Fluke 5730A High Precision Calibrator', 'Keysight 3458A 8.5-Digit DMM', 'NABL CC-2891 Traceable'],
+      standards: ['Fluke 5730A High Precision Calibrator', 'Keysight 3458A 8.5-Digit DMM', 'NABL CC-3687 Traceable'],
     },
     {
       id: 'temperature',

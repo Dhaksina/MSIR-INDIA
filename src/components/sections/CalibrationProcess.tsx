@@ -47,7 +47,7 @@ export default function CalibrationProcess() {
       title: 'NABL Certification & QR Seal',
       desc: 'Issuance of ISO/IEC 17025 accredited calibration certificate complete with digital verification QR code.',
       icon: FileCheck2,
-      specs: ['NABL Symbol Stamp CC-2891', 'Cryptographic QR Verification', 'PDF Cloud Vault Archival'],
+      specs: ['NABL Symbol Stamp CC-3687', 'Cryptographic QR Verification', 'PDF Cloud Vault Archival'],
     },
     {
       num: '06',

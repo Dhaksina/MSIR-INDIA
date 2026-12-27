@@ -808,7 +808,7 @@ export default function GenericFacilityPage() {
                       <span className="text-[10px] font-mono text-amber-400 uppercase font-bold">TIER 3 // MSIR INDIA ACCREDITED LAB</span>
                       <p className="text-xs font-bold text-amber-300">{facility.traceability.tier3}</p>
                     </div>
-                    <span className="px-2 py-0.5 rounded bg-amber-500 text-dark-950 font-bold text-[10px] font-mono">NABL CC-2891</span>
+                    <span className="px-2 py-0.5 rounded bg-amber-500 text-dark-950 font-bold text-[10px] font-mono">NABL CC-3687</span>
                   </div>
 
                   <div className="w-0.5 h-3 bg-amber-500/50 mx-auto" />

@@ -49,7 +49,7 @@ export default function Footer() {
 
             <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
               <span className="px-3 py-1 rounded bg-amber-500/10 text-amber-400 border border-amber-500/30">
-                NABL CERT: CC-2891
+                NABL CERT: CC-3687 · CAB ID: C-1567
               </span>
               <span className="px-3 py-1 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
                 ISO/IEC 17025:2017

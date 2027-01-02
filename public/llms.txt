@@ -1,0 +1,27 @@
+# MSIR INDIA
+
+> MSIR INDIA (MSIR India Pvt Ltd) is a calibration laboratory in Chromepet, Chennai, Tamil Nadu 600044, India. NABL CAB ID: C-1567. NABL Certificate No.: CC-3687.
+
+## Contact
+- Website: https://msirindia.com/
+- Phone: +91 97898 77567
+- Email: calibration@msirindia.com
+- Location: Chromepet, Chennai, Tamil Nadu 600044, India
+
+## Calibration facilities
+- [Electrotechnical calibration](https://msirindia.com/facilities/electrotechnical)
+- [Temperature & Humidity calibration](https://msirindia.com/facilities/temperature)
+- [Pressure & Vacuum calibration](https://msirindia.com/facilities/pressure)
+- [Mass & Volume calibration](https://msirindia.com/facilities/mass)
+- [RF & Microwave calibration](https://msirindia.com/facilities/rf)
+- [Dimensions calibration](https://msirindia.com/facilities/dimensions)
+- [Force calibration](https://msirindia.com/facilities/force)
+- [Torque calibration](https://msirindia.com/facilities/torque)
+- [Acceleration & Speed calibration](https://msirindia.com/facilities/acceleration)
+- [Sound calibration](https://msirindia.com/facilities/sound)
+- [Lux calibration](https://msirindia.com/facilities/lux)
+- [Fluid Flow calibration](https://msirindia.com/facilities/flow)
+
+## Notes
+- For instrument coverage, price and schedule, contact MSIR INDIA with the instrument details.
+- Accreditation scope details should be confirmed with MSIR INDIA for the specific instrument and parameter.

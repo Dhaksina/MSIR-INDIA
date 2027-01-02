@@ -78,3 +78,26 @@ export function facilityMetadata(slug: string): Metadata {
     twitter: { card: 'summary_large_image', title: seo.title, description: seo.description },
   };
 }
+
+export const FACILITY_NAMES: Record<string,string> = {
+  electrotechnical:'Electrotechnical', temperature:'Temperature & Humidity', pressure:'Pressure & Vacuum',
+  mass:'Mass & Volume', rf:'RF & Microwave', dimensions:'Dimensions', force:'Force', torque:'Torque',
+  acceleration:'Acceleration & Speed', sound:'Sound', lux:'Lux', flow:'Fluid Flow',
+};
+export function facilityServiceJsonLd(slug:string){
+  const name=FACILITY_NAMES[slug]||slug;
+  return {'@context':'https://schema.org','@type':'Service',name:`${name} Calibration Service`,
+    serviceType:`${name} calibration`,url:`${SITE_URL}/facilities/${slug}`,
+    provider:{'@type':'LocalBusiness','@id':`${SITE_URL}/#organization`,name:'MSIR INDIA',
+      telephone:'+91 97898 77567',email:'calibration@msirindia.com',
+      address:{'@type':'PostalAddress',addressLocality:'Chromepet, Chennai',addressRegion:'Tamil Nadu',postalCode:'600044',addressCountry:'IN'}},
+    areaServed:['Chennai','India']};
+}
+export const MSIR_FAQS=[
+ {q:'Where is MSIR INDIA calibration laboratory located?',a:'MSIR INDIA is located in Chromepet, Chennai, Tamil Nadu 600044, India. Contact: +91 97898 77567, calibration@msirindia.com.'},
+ {q:'What are MSIR INDIA NABL certificate details?',a:'MSIR INDIA NABL CAB ID is C-1567 and Certificate No. is CC-3687. Confirm accreditation scope for your specific instrument and parameter with MSIR INDIA.'},
+ {q:'Which calibration services does MSIR INDIA offer?',a:'MSIR INDIA offers electrotechnical, temperature & humidity, pressure & vacuum, mass & volume, RF & microwave, dimensions, force, torque, acceleration & speed, sound, lux and fluid flow calibration facilities.'},
+ {q:'How do I get a calibration price from MSIR INDIA?',a:'Contact MSIR INDIA on +91 97898 77567 or calibration@msirindia.com with instrument type, range and quantity to request a quotation.'},
+];
+export const msirFaqJsonLd={'@context':'https://schema.org','@type':'FAQPage',
+  mainEntity:MSIR_FAQS.map(f=>({'@type':'Question',name:f.q,acceptedAnswer:{'@type':'Answer',text:f.a}}))};

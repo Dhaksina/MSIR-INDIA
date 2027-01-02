@@ -1,7 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import FacilityDomainClient from './FacilityDomainClient';
-import { facilityMetadata } from '@/lib/seo';
+import { facilityMetadata, facilityServiceJsonLd } from '@/lib/seo';
 
 export function generateMetadata({ params }: { params: { domain: string } }): Metadata {
   return facilityMetadata(params.domain);
@@ -25,6 +25,9 @@ export function generateStaticParams() {
   ];
 }
 
-export default function GenericFacilityPage() {
-  return <FacilityDomainClient />;
+export default function GenericFacilityPage({ params }: { params: { domain: string } }) {
+  return (<>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(facilityServiceJsonLd(params.domain)) }} />
+    <FacilityDomainClient />
+  </>);
 }

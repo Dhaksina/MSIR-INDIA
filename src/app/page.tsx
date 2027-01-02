@@ -6,6 +6,7 @@ import ScrollStorytelling from '@/components/sections/ScrollStorytelling';
 import ClientCapsules from '@/components/sections/ClientCapsules';
 import CalibrationProcess from '@/components/sections/CalibrationProcess';
 import BookingControlPanel from '@/components/sections/BookingControlPanel';
+import { MSIR_FAQS, msirFaqJsonLd } from '@/lib/seo';
 
 export default function HomePage() {
   return (
@@ -30,6 +31,14 @@ export default function HomePage() {
       <CalibrationProcess />
 
       {/* 8. Online Control Panel Booking & Optical Scanner */}
+      <section className="max-w-5xl mx-auto px-4 py-16">
+        <h2 className="text-2xl font-bold text-white mb-4">MSIR INDIA Calibration Laboratory, Chennai</h2>
+        <p className="text-slate-300 leading-relaxed">MSIR INDIA (MSIR India Pvt Ltd) is a calibration laboratory in Chromepet, Chennai, Tamil Nadu 600044, India, with electrotechnical, temperature &amp; humidity, pressure, mass, dimensional, force, torque, RF, sound, lux and flow calibration facilities. NABL CAB ID: C-1567, Certificate No.: CC-3687. Contact +91 97898 77567 or calibration@msirindia.com.</p>
+        <div className="mt-10 space-y-6">
+          {MSIR_FAQS.map(f => (<div key={f.q}><h3 className="font-semibold text-white">{f.q}</h3><p className="text-slate-400 mt-1">{f.a}</p></div>))}
+        </div>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(msirFaqJsonLd) }} />
+      </section>
       <BookingControlPanel />
 
     </div>

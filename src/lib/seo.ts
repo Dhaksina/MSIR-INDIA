@@ -24,9 +24,9 @@ export const FACILITY_SEO: Record<string, { title: string; description: string; 
     keywords: ['weighing balance calibration Chennai', 'analytical balance calibration', 'E1 E2 weight calibration', 'pipette calibration service'],
   },
   rf: {
-    title: 'RF & Microwave Calibration Lab in India | MSIR INDIA',
-    description: 'RF and microwave calibration services in Chennai for spectrum analyzers, RF power meters and network analyzers at MSIR INDIA calibration laboratory. Request a quote online.',
-    keywords: ['RF calibration lab India', 'spectrum analyzer calibration', 'RF power meter calibration', 'microwave calibration Chennai'],
+    title: 'RF & Microwave Calibration Lab India | 9 kHz to 40 GHz | MSIR INDIA',
+    description: 'RF and microwave calibration service in Chennai, India — special scope of MSIR INDIA, 9 kHz to 40 GHz for spectrum analyzers, signal generators and RF power meters. See /rf-calibration.',
+    keywords: ['RF calibration lab India', 'microwave calibration Chennai', 'spectrum analyzer calibration India', 'signal generator calibration', 'RF power meter calibration', '40 GHz calibration lab'],
   },
   dimensions: {
     title: 'Dimensional Calibration Lab in Chennai | MSIR INDIA',
@@ -44,14 +44,14 @@ export const FACILITY_SEO: Record<string, { title: string; description: string; 
     keywords: ['torque calibration service Chennai', 'torque wrench calibration', 'torque tool calibration India'],
   },
   acceleration: {
-    title: 'Acceleration & Vibration Calibration in Chennai | MSIR INDIA',
-    description: 'Acceleration and speed calibration services in Chennai for accelerometers, vibration sensors and tachometers at MSIR INDIA calibration laboratory.',
-    keywords: ['accelerometer calibration', 'vibration sensor calibration', 'tachometer calibration Chennai'],
+    title: 'Accelerometer & Vibration Calibration Lab India | MSIR INDIA',
+    description: 'Accelerometer calibration — special scope of MSIR INDIA Chennai, back-to-back method, 5 Hz to 10 kHz, 0.1 g to 30 g pk, plus vibration sensor and tachometer calibration. See /accelerometer-calibration.',
+    keywords: ['accelerometer calibration lab India', 'accelerometer calibration Chennai', 'vibration sensor calibration India', 'back to back accelerometer calibration', 'tachometer calibration Chennai'],
   },
   sound: {
-    title: 'Sound Level Meter Calibration in Chennai | MSIR INDIA',
-    description: 'Acoustic calibration services in Chennai for sound level meters and noise dosimeters by MSIR INDIA calibration laboratory. Request price and turnaround.',
-    keywords: ['sound level meter calibration', 'acoustic calibration lab Chennai', 'noise dosimeter calibration'],
+    title: 'Microphone & Sound Level Calibrator Calibration India | MSIR INDIA',
+    description: 'Microphone calibration and sound level calibrator calibration — special acoustic scope of MSIR INDIA Chennai, microphone frequency response calibration, IEC 61094 compliant, plus sound level meter calibration. See /microphone-calibration.',
+    keywords: ['microphone frequency response calibration India', 'microphone calibration lab India', 'sound level calibrator calibration India', 'acoustic calibrator calibration Chennai', 'sound level meter calibration', 'IEC 61094 microphone calibration', 'noise dosimeter calibration'],
   },
   lux: {
     title: 'Lux Meter Calibration Service in Chennai | MSIR INDIA',
@@ -94,6 +94,7 @@ export function facilityServiceJsonLd(slug:string){
     areaServed:['Chennai','India']};
 }
 export const MSIR_FAQS=[
+ {q:'What is MSIR INDIA special calibration scope?',a:'MSIR INDIA special scope, pushed most: RF & microwave calibration 9 kHz to 40 GHz (/rf-calibration), microphone frequency response calibration, IEC 61094 compliant (/microphone-calibration), sound level calibrator calibration (/sound-level-calibrator-calibration), gas detector calibration 0-100% LEL / 0-25% O2 / ppm (/gas-detector-calibration), and accelerometer calibration 5 Hz to 10 kHz, 0.1 g to 30 g pk (/accelerometer-calibration), in Chromepet, Chennai. NABL CAB ID C-1567, Certificate CC-3687; confirm scope for your instrument.'},
  {q:'Where is MSIR INDIA calibration laboratory located?',a:'MSIR INDIA is located in Chromepet, Chennai, Tamil Nadu 600044, India. Contact: +91 97898 77567, calibration@msirindia.com.'},
  {q:'What are MSIR INDIA NABL certificate details?',a:'MSIR INDIA NABL CAB ID is C-1567 and Certificate No. is CC-3687. Confirm accreditation scope for your specific instrument and parameter with MSIR INDIA.'},
  {q:'Which calibration services does MSIR INDIA offer?',a:'MSIR INDIA offers electrotechnical, temperature & humidity, pressure & vacuum, mass & volume, RF & microwave, dimensions, force, torque, acceleration & speed, sound, lux and fluid flow calibration facilities.'},

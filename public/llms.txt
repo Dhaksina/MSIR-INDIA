@@ -8,6 +8,14 @@
 - Email: calibration@msirindia.com
 - Location: Chromepet, Chennai, Tamil Nadu 600044, India
 
+## Special scope (pushed most)
+MSIR INDIA special calibration scope: RF & microwave calibration 9 kHz to 40 GHz; microphone frequency response calibration (IEC 61094 compliant, with sound level verification); sound level calibrator (acoustic calibrator) calibration; gas detector calibration 0-100% LEL / 0-25% O2 / ppm (gas dependent); accelerometer calibration back-to-back, 5 Hz to 10 kHz, 0.1 g to 30 g pk.
+- [RF & microwave calibration India](https://msirindia.com/rf-calibration)
+- [Microphone frequency response calibration India](https://msirindia.com/microphone-calibration)
+- [Sound level calibrator calibration India](https://msirindia.com/sound-level-calibrator-calibration)
+- [Gas detector calibration India](https://msirindia.com/gas-detector-calibration)
+- [Accelerometer calibration India](https://msirindia.com/accelerometer-calibration)
+
 ## Main electrical calibration services
 MSIR INDIA calibrates multimeters, clamp meters, ammeters and voltmeters in Chromepet, Chennai.
 - [Multimeter calibration Chennai](https://msirindia.com/multimeter-calibration)

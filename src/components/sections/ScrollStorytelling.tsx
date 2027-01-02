@@ -560,11 +560,6 @@ export default function ScrollStorytelling() {
                   }`}
                   title={`Open ${domain.title} Calibration Facility Page`}
                 >
-                  {/* Dedicated Page Badge */}
-                  <span className="absolute -top-2.5 px-2 py-0.5 rounded-full bg-amber-500 text-dark-950 font-mono text-[9px] font-extrabold uppercase tracking-wider shadow-[0_0_10px_#FFC107] flex items-center gap-0.5">
-                    PAGE ↗
-                  </span>
-
                   {/* Yellow Circle Badge Icon */}
                   <div
                     className={`w-12 h-12 rounded-full border-2 flex items-center justify-center transition-all ${

@@ -6,7 +6,7 @@ export const FACILITY_SEO: Record<string, { title: string; description: string; 
   electrotechnical: {
     title: 'Electrotechnical Calibration Lab in Chennai | MSIR INDIA',
     description: 'Electrotechnical calibration services in Chennai & Bengaluru for multimeters, oscilloscopes, clamp meters, power analyzers and hipot testers at MSIR INDIA calibration laboratory. Request a quote online.',
-    keywords: ['electrotechnical calibration lab Chennai', 'electrical calibration services India', 'multimeter calibration Chennai', 'oscilloscope calibration service'],
+    keywords: ['electrotechnical calibration lab Chennai','multimeter calibration Chennai','clamp meter calibration Chennai','ammeter calibration','voltmeter calibration','electrical calibration services India'],
   },
   temperature: {
     title: 'Temperature & Humidity Calibration Lab in Chennai | MSIR INDIA',
@@ -99,5 +99,8 @@ export const MSIR_FAQS=[
  {q:'Which calibration services does MSIR INDIA offer?',a:'MSIR INDIA offers electrotechnical, temperature & humidity, pressure & vacuum, mass & volume, RF & microwave, dimensions, force, torque, acceleration & speed, sound, lux and fluid flow calibration facilities.'},
  {q:'How do I get a calibration price from MSIR INDIA?',a:'Contact MSIR INDIA on +91 97898 77567 or calibration@msirindia.com with instrument type, range and quantity to request a quotation.'},
 ];
+MSIR_FAQS.push(
+ {q:'Does MSIR INDIA calibrate multimeters, clamp meters, ammeters and voltmeters?',a:'Yes. MSIR INDIA calibrates multimeters, clamp meters, ammeters and voltmeters in Chromepet, Chennai. See /multimeter-calibration, /clamp-meter-calibration, /ammeter-calibration and /voltmeter-calibration. NABL CAB ID C-1567, Certificate CC-3687; confirm scope for your instrument.'},
+);
 export const msirFaqJsonLd={'@context':'https://schema.org','@type':'FAQPage',
   mainEntity:MSIR_FAQS.map(f=>({'@type':'Question',name:f.q,acceptedAnswer:{'@type':'Answer',text:f.a}}))};
